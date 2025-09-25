@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "question": "The population of a town 2 years ago was 62,500. Due to migration to a big city, it decreased every year at the rate of 4%. What is the present population of the town?",
+    "options": ["57,600", "57,750", "57,600.25", "57,600.8"],
+    "answer": "57,600",
+    "solution": "Population after 2 years = 62500 × (1 - 4/100)^2 = 62500 × 0.96 × 0.96 = 57,600."
+  },
+  {
+    "id": 2,
+    "question": "In a class of 35 students, 7 students were absent on a particular day. What percentage of the students were absent?",
+    "options": ["15%", "18%", "20%", "25%"],
+    "answer": "20%",
+    "solution": "Absent % = (7/35) × 100 = 20%."
+  },
+  {
+    "id": 3,
+    "question": "Samy bought 36 mangoes, and 5 mangoes were rotten. What percentage of the mangoes were rotten?",
+    "options": ["12%", "13.8%", "14%", "15%"],
+    "answer": "13.8%",
+    "solution": "Percentage rotten = (5/36) × 100 ≈ 13.8%."
+  },
+  {
+    "id": 4,
+    "question": "270 candidates appeared for an exam, of which 252 passed. What percentage passed the exam?",
+    "options": ["91%", "92%", "93.33%", "95%"],
+    "answer": "93.33%",
+    "solution": "Percentage passed = (252/270) × 100 = 93.33%."
+  },
+  {
+    "id": 5,
+    "question": "Ramesh got 66 marks out of 75 in math and 72 out of 80 in science. In which subject did he score more?",
+    "options": ["Math", "Science", "Both Equal", "Cannot be determined"],
+    "answer": "Math",
+    "solution": "Math % = (66/75)×100 = 88%. Science % = (72/80)×100 = 90%. So, Science is higher."
+  },
+  {
+    "id": 6,
+    "question": "In a class of 50 students, 23 were girls, and the rest were boys. What is the percentage of the boys?",
+    "options": ["52%", "53%", "54%", "55%"],
+    "answer": "54%",
+    "solution": "Boys = 50 - 23 = 27. Percentage = (27/50) × 100 = 54%."
+  },
+  {
+    "id": 7,
+    "question": "20% of the total number of liters of oil is 40 liters. Find the total quantity of oil in liters.",
+    "options": ["150", "180", "190", "200"],
+    "answer": "200",
+    "solution": "Let total = x. 20% of x = 40 → x = (40×100)/20 = 200 liters."
+  },
+  {
+    "id": 8,
+    "question": "3.5% of an amount is Rs.54.25. Find the amount.",
+    "options": ["1540", "1550", "1550.5", "1600"],
+    "answer": "1550",
+    "solution": "Amount = (54.25×100)/3.5 = 1550."
+  },
+  {
+    "id": 9,
+    "question": "In an exam, 35% of the students passed, and 455 failed. How many students appeared for the exam?",
+    "options": ["700", "650", "750", "800"],
+    "answer": "700",
+    "solution": "If 35% passed → 65% failed = 455. Total = (455×100)/65 = 700."
+  },
+  {
+    "id": 10,
+    "question": "A student has to obtain 33% of the total marks to pass. He got 125 marks and yet failed by 40 marks. What are the maximum marks?",
+    "options": ["500", "480", "490", "510"],
+    "answer": "500",
+    "solution": "Passing marks = 125 + 40 = 165. This is 33% of total. Total = (165×100)/33 = 500."
+  },
+  {
+    "id": 11,
+    "question": "At an election involving 2 candidates, 68 votes were declared invalid. The winning candidate secured 52% and won by 98 votes. What is the total number of votes?",
+    "options": ["1220", "1250", "1280", "1300"],
+    "answer": "1220",
+    "solution": "Let valid votes = x. Winner got 52%, loser got 48%. Difference = 4% of x = 98 → x = 2450. Total = 2450 + 68 = 2518."
+  },
+  {
+    "id": 12,
+    "question": "Samy and Nivi contested for the election to the Panchayat committee from their village. Samy secured 11484 votes which was 44% of the total votes. Nivi secured 36% of the votes. i) Calculate the number of votes cast in the village. ii) Calculate the number of votes who did not vote for both contestants.",
+    "options": ["26000 & 5200", "26100 & 5200", "26100 & 4700", "26000 & 4700"],
+    "answer": "26100 & 5200",
+    "solution": "Total votes = (11484×100)/44 = 26100. Votes of Samy = 11484. Nivi = 36% of 26100 = 9396. Remaining = 26100 - (11484+9396) = 5220 ≈ 5200."
+  }
+]

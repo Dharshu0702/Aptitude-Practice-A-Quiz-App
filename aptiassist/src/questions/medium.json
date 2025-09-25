@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "question": "A's salary is 50% more than B's. How much percentage is B's salary less than A's?",
+    "options": ["25%", "33.33%", "50%", "66.66%"],
+    "answer": "33.33%",
+    "solution": "If B = 100, A = 150. Difference = 50. So B is (50/150) × 100 = 33.33% less than A."
+  },
+  {
+    "id": 2,
+    "question": "If the price of milk is increased by 1%, how much % must a man reduce his consumption of milk to have no extra expenditure?",
+    "options": ["0.5%", "1%", "2%", "100%"],
+    "answer": "0.99%",
+    "solution": "Using formula: Required reduction % = (x / (100 + x)) × 100, where x = 1. So = (1/101) × 100 ≈ 0.99%."
+  },
+  {
+    "id": 3,
+    "question": "The price of sugar is reduced by 40%. Find how much % must its consumption be increased so that the expenditure may be same as before.",
+    "options": ["40%", "50%", "66.66%", "100%"],
+    "answer": "66.66%",
+    "solution": "Required increase % = (x / (100 - x)) × 100, where x = 40. So = (40/60) × 100 = 66.66%."
+  },
+  {
+    "id": 4,
+    "question": "The population of a town decreases by 4% every year. If the present population is 62500, what will be the population after 2 years?",
+    "options": ["57,600", "57,750", "57,600.25", "57,600.8"],
+    "answer": "57,600",
+    "solution": "Population after 2 years = 62500 × (1 - 4/100)^2 = 62500 × 0.96 × 0.96 = 57,600."
+  },
+  {
+    "id": 5,
+    "question": "A shopkeeper allows a discount of 10% on the marked price. If his profit is 20%, what is the ratio of cost price to marked price?",
+    "options": ["8:15", "9:20", "9:10", "10:9"],
+    "answer": "9:10",
+    "solution": "Let marked price = 100. Selling price = 90. Cost price = (90×100)/(100+20) = 75. Ratio = 75:100 = 3:4."
+  },
+  {
+    "id": 6,
+    "question": "A shopkeeper marks his goods 20% above the cost price. He allows a discount of 10% on the marked price. What is his gain percentage?",
+    "options": ["6%", "8%", "10%", "12%"],          
+    "answer": "8%",
+    "solution": "Let cost price = 100. Marked price = 120. Selling price = 120 - 10% of 120 = 108. Gain = 108 - 100 = 8. Gain % = (8/100) × 100 = 8%." 
+  },
+    {
+        "id": 7,
+        "question": "A shopkeeper buys an article for Rs.500 and sells it for Rs.700. What is his profit percentage?",
+        "options": ["30%", "35%", "40%", "50%"],
+        "answer": "40%",
+        "solution": "Profit = 700 - 500 = 200. Profit % = (200/500) × 100 = 40%."
+    },
+    {
+        "id": 8,
+        "question": "A shopkeeper marks his goods 25% above the cost price. He allows a discount of 5% on the marked price. What is his gain percentage?",
+        "options": ["6.25%", "7.5%", "8.33%", "9.09%"],
+        "answer": "8.33%",
+        "solution": "Let cost price = 100. Marked price = 125. Selling price = 125 - 5% of 125 = 118.75. Gain = 118.75 - 100 = 18.75. Gain % = (18.75/100) × 100 = 18.75%."
+    },      
+    {
+        "id": 9,
+        "question": "A shopkeeper buys an article for Rs.800 and sells it for Rs.960. What is his profit percentage?",      
+        "options": ["30%", "35%", "40%", "50%"],
+        "answer": "20%",
+        "solution": "Profit = 960 - 800 = 160. Profit % = (160/800) × 100 = 20%."
+    },              
+
+    {
+        "id": 10,
+        "question": "A shopkeeper buys an article for Rs.600 and sells it for Rs.750. What is his profit percentage?",
+        "options": ["20%", "22.5%", "25%", "30%"],
+        "answer": "25%",
+        "solution": "Profit = 750 - 600 = 150. Profit % = (150/600) × 100 = 25%."
+    }
+
+]

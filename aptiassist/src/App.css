@@ -1,0 +1,123 @@
+/* Global background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e6f0ff; /* very light blue */
+  color: #0d1b2a; /* dark navy text */
+}
+
+/* Navbar */
+.navbar {
+  background-color: #003366; /* deep blue */
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+button {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin: 10px; /* add margin on all sides for spacing */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* spacing between buttons */
+  margin-top: 20px;
+}
+
+/* Global background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e6f0ff; /* very light blue */
+  color: #0d1b2a; /* dark navy text */
+}
+
+/* Navbar */
+.navbar {
+  background-color: #003366; /* deep blue */
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Buttons */
+button {
+  background-color: #0066cc; /* medium blue */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #004d99; /* darker blue */
+}
+
+/* Cards/Containers */
+.card {
+  background-color: #f0f8ff; /* very light blue */
+  border: 1px solid #99ccff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px;
+  box-shadow: 0px 4px 6px rgba(0, 51, 102, 0.2);
+}
+
+/* Inputs */
+input, select, textarea {
+  border: 1px solid #99ccff;
+  border-radius: 6px;
+  padding: 8px;
+  width: 100%;
+  margin: 8px 0;
+  outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 4px #66a3ff;
+}
+
+
+button:hover {
+  background-color: #004d99; /* darker blue */
+}
+
+/* Cards/Containers */
+.card {
+  background-color: #f0f8ff; /* very light blue */
+  border: 1px solid #99ccff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px;
+  box-shadow: 0px 4px 6px rgba(0, 51, 102, 0.2);
+}
+
+/* Inputs */
+input, select, textarea {
+  border: 1px solid #99ccff;
+  border-radius: 6px;
+  padding: 8px;
+  width: 100%;
+  margin: 8px 0;
+  outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 4px #66a3ff;
+}
